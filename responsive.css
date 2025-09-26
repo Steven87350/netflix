@@ -1,0 +1,93 @@
+/* Responsive adjustments for Netflix-like header and hero */
+
+/* Large tablets / small desktops */
+@media (max-width: 1200px) {
+  .nf-nav { padding: 0 3%; }
+  .nf-menu ul { gap: 12px; }
+  .nf-menu a { font-size: 0.9rem; }
+  .parent { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  h1 { font-size: 6rem; }
+  .row__scroller { grid-auto-columns: minmax(160px, 1fr); }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  h1 { font-size: 5rem; }
+  .div1 p { font-size: 18px; }
+  .btn1 { width: 170px; height: 46px; }
+  .row__scroller { grid-auto-columns: minmax(180px, 1fr); }
+}
+
+/* Mobile landscape and below */
+@media (max-width: 768px) {
+  .nf-nav { 
+    height: 60px; 
+    padding: 0 3%;
+ }
+  .nf-logo {
+     font-size: 1.4rem; 
+    }
+
+  .nf-right { 
+    gap: 10px; 
+}
+
+  .nf-link {
+     display: none;
+     }
+
+  .nf-menu ul { 
+    gap: 10px; 
+}
+  .nf-menu { 
+    display: none;
+ }
+  header { 
+    background-color: black; 
+}
+  .nf-search-input { 
+    width: 160px; 
+}
+  .parent { 
+    margin-top: 60px; 
+    grid-template-columns: 1fr; 
+}
+  .div1 {
+     max-width: 90%;
+      padding: 16px; 
+    }
+  h1 { 
+    font-size: 3.5rem;
+ }
+  .div1 p { font-size: 16px; }
+  .btn1 { width: 160px; height: 44px; }
+  .row__scroller { grid-auto-columns: minmax(140px, 48%); }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .nf-icon { 
+    font-size: 0.95rem; 
+}
+  .nf-avatar { 
+    width: 24px; 
+    height: 24px; 
+}
+  .nf-search-input { 
+    width: 140px; 
+}
+  h1 { 
+    font-size: 2.4rem;
+ }
+  .btn1 { 
+    width: 150px;
+     height: 42px; 
+    }
+  .div1 {
+     padding: 14px;
+     }
+  .row__scroller { grid-auto-columns: minmax(120px, 70%); }
+  .footer__bottom { flex-direction: column; text-align: center; }
+}
+
+
